@@ -2,6 +2,8 @@
 
 Summary: In this project you will study the interaction of web-services between IT systems through the REST architectural style, the advantages and disadvantages of such communication, learn how to read and compose messages. You will also learn what is data mapping (received and sent) and how to describe errors.
 
+💡 [Tap here](https://new.oprosso.net/p/4cb31ec3f47a4596bc758ea1861fb624) **to leave your feedback on the project**. It's anonymous and will help our team make your educational experience better. We recommend completing the survey immediately after the project.
+
 ## Contents
 
 1. [Chapter I](#chapter-i) \
@@ -417,5 +419,3 @@ According to the conditions of Task 1, describe the queries for the integration 
 5. All responses must contain: 
    1) a status code;
    2) the body of the response or a description of what it should contain (if applicable).
-
-💡 [Tap here](https://forms.yandex.ru/cloud/65b90a9feb614608d36b8e42/) **to leave your feedback on the project**. Product Team really tries to make your educational experience better.
