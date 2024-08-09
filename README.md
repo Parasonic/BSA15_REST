@@ -41,8 +41,8 @@ REST is an architectural style, a set of rules for how systems or components int
 ### Literature
 
 1. [Н. Krikun "How to stop catching "fleas" in integration"](https://www.youtube.com/watch?v=u45LR7t4oHg&t=939s).
-2. [Fear integration - don't go into analytics](https://habr.com/ru/companies/maxilect/articles/592533/).
-3. [How an analyst should work with tasks on integration - step-by-step instructions / habr.com](https://habr.com/ru/articles/735332/).
+2. [Fear integration — don't go into analytics](https://habr.com/ru/companies/maxilect/articles/592533/).
+3. [How an analyst should work with tasks on integration — step-by-step instructions / habr.com](https://habr.com/ru/articles/735332/).
 4. [What is API](https://habr.com/ru/articles/464261/).
 5. [D. Leonov "REST API: an approach to solving the integration problem"](https://www.youtube.com/watch?v=jTXw-6wx6K8).
 6. [D. Chengayev "What is Rest API"](https://www.youtube.com/watch?v=J4Fy6lmLBr0&t=43s).
@@ -86,9 +86,9 @@ You can learn more about the principles and characteristics of the REST architec
 
 **Data Presentation Format**: The way in which data is transmitted, e.g.:
 
-- XML - information markup language;
-- JSON - text format for data exchange;
-- Binary - binary format.
+- XML — information markup language;
+- JSON — text format for data exchange;
+- Binary — binary format.
 
 **Data Transfer Protocol:** A set of agreements that define how data is exchanged between systems and/or components of systems. The agreements specify:
 
@@ -101,11 +101,11 @@ You can learn more about the principles and characteristics of the REST architec
 
 **Resources: https://21-school.ru/blog**
 
-**https://** - sheme, transport indication, protocol.
+**https://** — sheme, transport indication, protocol.
 
-**21-school.ru** - host, the server to communicate with. 
+**21-school.ru** — host, the server to communicate with. 
 
-**blog** - resource, the object with which the interaction is performed, School 21 blog.
+**blog** — resource, the object with which the interaction is performed, School 21 blog.
 
 **HTTP:**  HTTP is a widespread data transfer protocol originally designed for transferring hypertext documents (i.e., documents that may contain links that allow you to organize a transition to other documents). It is also used to transfer arbitrary data.
 
@@ -115,13 +115,13 @@ The integration operations in REST-full are described by HTTP verbs.
 
 There are 4 main HTTP methods that are used in requests to interact with resources in the REST system:
 
-GET - get a specific resource (by id) or a collection of resources;
+GET — get a specific resource (by id) or a collection of resources;
 
-POST - create a new resource;
+POST — create a new resource;
 
-PUT - update a specific resource (by id);
+PUT — update a specific resource (by id);
 
-DELETE - delete a specific resource by id.
+DELETE — delete a specific resource by id.
 
 **API** is:
 
@@ -139,7 +139,7 @@ API is a contract (agreement, description) of interaction between programs. It c
 Some articles about integration and APIs:
 
 1. [Molechka](https://habr.com/ru/users/Molechka/) "What is API" <https://habr.com/ru/articles/464261/#directly>.
-2. [katherine_a](https://habr.com/ru/users/katherine_a/) "How an analyst should work with tasks on integration - step-by-step instructions" https://habr.com/ru/articles/735332/.
+2. [katherine_a](https://habr.com/ru/users/katherine_a/) "How an analyst should work with tasks on integration — step-by-step instructions" https://habr.com/ru/articles/735332/.
 
 ### 3. Documentation <div id="33"></div>
 
@@ -159,7 +159,7 @@ Mapping is the assignment of data fields in different data storage and transmiss
 
 What to compare and consider when mapping
 
-1. Identifier - the system name of the field under which the data is stored in the source or transmitted in the message. In case the field is stored in a table - a record with a period (table identifier. field identifier). Or the name of the table is written above, as a table of contents of the field group.
+1. Identifier — the system name of the field under which the data is stored in the source or transmitted in the message. In case the field is stored in a table — a record with a period (table identifier. field identifier). Or the name of the table is written above, as a table of contents of the field group.
 2. Business name / description of the field.
 3. Data type (text, number (integer or fractional), date, list of values, etc.) 
 4. Dimensionality (length of the field).
@@ -247,7 +247,7 @@ Each master has the ability to view the schedule and appointments for their serv
 ### Exercise 00 – Terminology <div id="51"></div>
 
 1. Match terms (A-D) and their definitions/explanations. 
-2. For each term, indicate one option from 1) - 8).
+2. For each term, indicate one option from 1) — 8).
 
 **Terms:**
 
@@ -321,11 +321,11 @@ According to the conditions of Task 1, describe the requirements for integration
    1) the method;
    2) the assumed URL path;
    3) parameters (if applicable);
-   4) request body - a description of what the body should contain (if applicable). 
-4. The response set must contain at least 2 responses - successful and unsuccessful. 
+   4) request body — a description of what the body should contain (if applicable). 
+4. The response set must contain at least 2 responses — successful and unsuccessful. 
 5. All responses must contain: 
    1) a status code;
-   2) the body of the response - a description of what it should contain (if applicable).
+   2) the body of the response — a description of what it should contain (if applicable).
 
 ### Exercise 05 — Description of Request/Response Elements <div id="56"></div>
 
@@ -366,7 +366,7 @@ Specify:
    6. mandatory,
    7. conditions, constraints,
    8. link to reference;
-2. Message side - specified in ex.5.
+2. Message side — specified in ex.5.
 
 ### Exercise 07 — Errors Description <div id="58"></div>
 
@@ -415,7 +415,7 @@ According to the conditions of Task 1, describe the queries for the integration 
    2) the assumed URL path;
    3) parameters (if applicable);
    4) the body of the request or a description of what the body should contain (if applicable). 
-4. The response set must contain at least 2 responses - successful and unsuccessful. 
+4. The response set must contain at least 2 responses — successful and unsuccessful. 
 5. All responses must contain: 
    1) a status code;
    2) the body of the response or a description of what it should contain (if applicable).
