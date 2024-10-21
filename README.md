@@ -40,19 +40,17 @@ REST is an architectural style, a set of rules for how systems or components int
 
 ### Literature
 
-1. [Н. Krikun "How to stop catching "fleas" in integration"](https://www.youtube.com/watch?v=u45LR7t4oHg&t=939s).
+1. [Н. Krikun "How to stop catching "fleas" in integration"](https://rutube.ru/video/389ea1d1c354dd752e532843c1985281/).
 2. [Fear integration — don't go into analytics](https://habr.com/ru/companies/maxilect/articles/592533/).
 3. [How an analyst should work with tasks on integration — step-by-step instructions / habr.com](https://habr.com/ru/articles/735332/).
 4. [What is API](https://habr.com/ru/articles/464261/).
-5. [D. Leonov "REST API: an approach to solving the integration problem"](https://www.youtube.com/watch?v=jTXw-6wx6K8).
-6. [D. Chengayev "What is Rest API"](https://www.youtube.com/watch?v=J4Fy6lmLBr0&t=43s).
-7. [A.Burakov "REST, what are you? A clear introduction to the technology for IT analysts"](https://www.youtube.com/watch?v=DB2SER51mcU&t=2510s).
+5. [D. Leonov "REST API: an approach to solving the integration problem"](https://rutube.ru/video/d6b6228b503e28041f50d11d2f9e26f5/).
 
 ## Chapter II <div id="chapter-ii"></div>
 
 ### General Rules <div id="21"></div>
 
-1. Along the way, you may feel a sense of uncertainty and a severe lack of information: that's OK. Remember, the information in the repository and on Google is always with you. So are your peers and Slack. Communicate. Search. Use common sense. Don't be afraid to make mistakes.
+1. Along the way, you may feel a sense of uncertainty and a severe lack of information: that's OK. Remember, the information in the repository and on Google is always with you. So are your peers and Rocket.Chat. Communicate. Search. Use common sense. Don't be afraid to make mistakes.
 2. Pay attention to sources of information. Check. Think. Analyse. Compare. 
 3. Look at the text of each assignment. Read it several times. 
 4. Read the examples carefully. There may be something in them that is not explicitly stated in the task itself.
@@ -69,12 +67,12 @@ REST is an architectural style, a set of rules for how systems or components int
 
 ### 1. Theory <div id="31"></div>
 
-REST (Representational State Transfer, [Roy Fielding](https://en.wikipedia.org/wiki/Roy_Fielding) 2000г.) is an architectural style for providing standards for communication between computer systems on a network. Following the standards makes it easier for systems to communicate with each other. Systems that are REST-compliant and are often referred to as RESTful. 
+REST (Representational State Transfer, [Roy Fielding](https://en.wikipedia.org/wiki/Roy_Fielding) 2000г.) is an architectural style for providing standards for communication between computer systems in a network. Following the standards makes it easier for systems to communicate with each other. Systems that are REST-compliant and are often referred to as RESTful. 
 
-RESTfull-integration architecture should follow the 6 principles (Fielding's constraints):
+A RESTful integration architecture should follow the 6 principles (Fielding's Constraints):
 
 1. Client-server architecture: separation of responsibilities; client and server functions are separated. 
-2. Statelessness: the server gets all the information to process in each request (does not store the information in itself).
+2. Statelessness: the server receives all the information to process in each request (does not store the information in itself).
 3. Cacheability: the server stores responses for future use.
 4. Uniform interface (HATEOAS): style constraints by which the server returns not only the resource, but also its relationships to other resources and the actions that can be performed on it.
 5. Layered system: neither the client nor the server is aware of the call chain beyond their direct contacts.
@@ -84,59 +82,59 @@ You can learn more about the principles and characteristics of the REST architec
 
 ### 2. General Concepts <div id="31"></div>
 
-**Data Presentation Format**: The way in which data is transmitted, e.g.:
+**Data Presentation Format**: The way the data is transferred, such as:
 
 - XML — information markup language;
-- JSON — text format for data exchange;
+- JSON — text format for exchanging data;
 - Binary — binary format.
 
 **Data Transfer Protocol:** A set of agreements that define how data is exchanged between systems and/or components of systems. The agreements specify:
 
 - exchange rules;
-- a set of data transmission formats;
-- a unified way of message transmission;
+- a set of data transfer formats;
+- a uniform method of message transmission;
 - error handling procedures.
 
 **Transport:** Network transmission protocols.
 
-**Resources: https://21-school.ru/blog**
+**Resources: https://21-school.ru/blog**.
 
 **https://** — sheme, transport indication, protocol.
 
 **21-school.ru** — host, the server to communicate with. 
 
-**blog** — resource, the object with which the interaction is performed, School 21 blog.
+**blog** — resource, the object with which interaction is performed, School 21 blog.
 
-**HTTP:**  HTTP is a widespread data transfer protocol originally designed for transferring hypertext documents (i.e., documents that may contain links that allow you to organize a transition to other documents). It is also used to transfer arbitrary data.
+**HTTP is a widely used data transfer protocol that was originally designed to transfer hypertext documents (i.e., documents that may contain links that allow you to navigate to other documents). It is also used to transfer arbitrary data.
 
-**HTTP methods**
+**HTTP Methods**
 
-The integration operations in REST-full are described by HTTP verbs.
+The integration operations in RESTful are described by HTTP verbs.
 
 There are 4 main HTTP methods that are used in requests to interact with resources in the REST system:
 
-GET — get a specific resource (by id) or a collection of resources;
+GET — retrieve a specific resource (by ID) or a collection of resources;
 
 POST — create a new resource;
 
-PUT — update a specific resource (by id);
+PUT — update a specific resource (by ID);
 
-DELETE — delete a specific resource by id.
+DELETE — delete a specific resource by ID.
 
 **API** is:
 
-- Application Programming Interface, a description of the way in which software systems or components of systems interact.
+- Application Programming Interface, a description of the way software systems or components of systems interact.
 - A mechanism for interaction between program components.
 - A product that allows external users to provide access to a system.
 
 API is a contract (agreement, description) of interaction between programs. It contains:
 
-- the operation that the system should (and can) perform;
-- input data (data that is received as input);
-- output data (data that can be obtained as a result of the operation);
+- The operation that the system should (and can) perform;
+- Input data (data received as input);
+- Output data (data that can be obtained as a result of the operation);
 - error messages (description of errors).  
 
-Some articles about integration and APIs:
+Some articles on integration and APIs:
 
 1. [Molechka](https://habr.com/ru/users/Molechka/) "What is API" <https://habr.com/ru/articles/464261/#directly>.
 2. [katherine_a](https://habr.com/ru/users/katherine_a/) "How an analyst should work with tasks on integration — step-by-step instructions" https://habr.com/ru/articles/735332/.
@@ -159,12 +157,12 @@ Mapping is the assignment of data fields in different data storage and transmiss
 
 What to compare and consider when mapping
 
-1. Identifier — the system name of the field under which the data is stored in the source or transmitted in the message. In case the field is stored in a table — a record with a period (table identifier. field identifier). Or the name of the table is written above, as a table of contents of the field group.
+1. Identifier — the system name of the field under which the data is stored in the source or transmitted in the message. If the field is stored in a table — a record with a period (table identifier, field identifier). Or the name of the table is written above, as a table of contents of the field group.
 2. Business name / description of the field.
-3. Data type (text, number (integer or fractional), date, list of values, etc.) 
+3. Data type (text, number (integer or fractional), date, list of values, etc.). 
 4. Dimensionality (length of the field).
-5. Mandatory; can be different for the sending and receiving system.
-6. Comments: conditions, restrictions, processing/transformation order if necessary.
+5. Mandatory; may be different for sending and receiving systems.
+6. Comments: conditions, restrictions, processing/transformation order, if necessary.
 
 ### 5. Errors Handling <div id="35"></div>
 
@@ -180,7 +178,7 @@ In addition, error messages contain other information, such as the inaccessibili
 
 The management of a chain of barbershops decided to implement an online booking system. The main objective is to develop the business by expanding the customer base through the possibility of online registration, as well as to reduce employee labour costs and manual labour by automatically informing customers through communication channels. 
 
-Both registered and unregistered visitors can book an appointment on the website. When making an appointment, they can select the type of service: hairdressing or cosmetology, as well as the service itself, the master and the time from the available intervals. The system should provide automatic sending of reminders to clients through the communication channel chosen by the client (Telegram, WhatsApp, VK, sms) according to the schedule set by the manager. After receiving a service, the system offers the client to evaluate the service and write suggestions on how to improve the work.
+Both registered and unregistered visitors can book an appointment on the website. When making an appointment, they can select the type of service: hairdressing or cosmetology, as well as the service itself, the master and the time from the available intervals. The system should provide automatic sending of reminders to clients through the communication channel chosen by the client (Telegram, WhatsApp, VK, SMS) according to the schedule set by the manager. After receiving a service, the system offers the client to evaluate the service and write suggestions on how to improve the work.
 
 The schedule of masters and the services provided by each master should be entered by the manager, who may be more than one person. This person is also responsible for keeping the schedule up to date and adjusting it if necessary, communicating with customers manually, marking the service, charging and accepting payment, sending the payment data to the accounting department. The manager can also receive reports on completed services and view customer feedback.
 
@@ -205,7 +203,7 @@ Each master has the ability to view the schedule and appointments for their serv
 **Main scenario:**
 
 1. The client opens the registration page.
-2. The client enters the phone number and name (patronymic).
+2. The client enters their phone number and name (patronymic).
 3. The system confirms that the phone is not registered in the system.
 4. The client enters the preferred password.
 5. The system informs the password level (weak, medium, high).
@@ -232,7 +230,7 @@ Each master has the ability to view the schedule and appointments for their serv
 **Main scenario:**
 
 1. The manager opens the client registration page.
-2. The manager enters the phone number and name that the client provided over the phone.
+2. The manager enters their phone number and name that the client provided over the phone.
 3. The system confirms that the phone is not registered in the system.
 4. The system registers the client, generates a temporary password, sends a SMS to the client's phone about registration with name, login, temporary password.
 
@@ -247,7 +245,7 @@ Each master has the ability to view the schedule and appointments for their serv
 ### Exercise 00 – Terminology <div id="51"></div>
 
 1. Match terms (A-D) and their definitions/explanations. 
-2. For each term, indicate one option from 1) — 8).
+2. For each term, select one option from 1) — 8).
 
 **Terms:**
 
@@ -261,9 +259,9 @@ Each master has the ability to view the schedule and appointments for their serv
 1) Inconsistency, disagreement with something in time; non-simultaneity. 
 2) Coordination of movements, actions of two or more people, events, or processes.
 3) An architectural style for the interaction of distributed application components in a network.
-4) A protocol for distributed application component interaction proposed by Roy Fielding.
+4) A protocol proposed by Roy Fielding for the interaction of distributed application components.
 5) The ability of a system, network, or process to increase its performance as resources are added.
-6) The property of a method that allows the service to be returned to the same state as the initial call when it is called again.
+6) The property of a method that allows the service to be returned to the same state as when it was first called.
 7) The ability of a system, network, or process to increase its performance without adding resources.
 8) Increasing the performance of Web applications by using previously stored data.
 9) Information fatigue syndrome.
@@ -287,9 +285,9 @@ What to do:
 1. Describe the complete sequence of steps and alternative scenarios for each step.
 2. Specify information in each step of the scenario:
    1) about the application (server, client, service);
-   2) the role(s) that perform the actions.
-3. For steps where there is integration interaction, specify the integration methods.
-4. Write out the references that are used in UC.
+   2) the role(s) performing the actions.
+3. For steps that involve integration interaction, specify the integration methods.
+4. List the references used in UC.
 5. In case links to references are involved in integration interaction, finalize UC taking into account the transfer of reference data (choose one of the options):
    1) the actual reference is transferred before the UC is executed (include in the precondition);
    2) the required reference record is transferred together with the initial message;
@@ -315,15 +313,15 @@ According to the conditions of Task 1, describe the requirements for integration
 1. Generate question-answer sets for each integration case.
 2. Determine which HTTP method is more appropriate for each integration case, including references, based on the following criteria: 
    1) What CRUD operation will be performed on the data?
-   2) Is it required to apply a secure method?
-   3) Is it required to apply an idempotent method?
-3. Each request must contain:
-   1) the method;
+   2) Is it necessary to use a secure method?
+   3) Is it necessary to use an idempotent method?
+3. Each query must include:
+   1) The method;
    2) the assumed URL path;
    3) parameters (if applicable);
    4) request body — a description of what the body should contain (if applicable). 
-4. The response set must contain at least 2 responses — successful and unsuccessful. 
-5. All responses must contain: 
+4. The response set must contain at least 2 responses - successful and unsuccessful. 
+5. All responses must include: 
    1) a status code;
    2) the body of the response — a description of what it should contain (if applicable).
 
@@ -380,10 +378,10 @@ For each integration option, UC04 Register a Client (Manager), describe the elem
 6) criticality (warning / criticism / blocker).
 
 1. Describe the error handling requirements for each step. 
-2. Consider the requirements when external system messages are received:
-   1. violation of field mandatory;
-   2. violation of type;
-   3. violation of dimensionality;
+2. Consider the requirements when receiving external system messages:
+   1. field mandatory violation;
+   2. type violation;
+   3. dimensionality violations;
    4. logical conditions;
    5. for processing of inaccessibility of the external system;
    6. requirements for matching links to records in references of different systems.
@@ -403,13 +401,13 @@ Do the following:
 
 ### \*Exercise 09 — Definition and Description of Methods <div id="510"></div>
 
-According to the conditions of Task 1, describe the queries for the integration of UC02 Create master schedule.
+Using the conditions from Task 1, describe the queries for integrating UC02 Create Master Schedule.
 
-1. Form question-answer sets for each integration case. 
-2. Determine which HTTP method is more appropriate for each integration case based on the following criteria: 
+1. Create question-answer sets for each integration case. 
+2. Determine which HTTP method is more appropriate for each integration case based on the following criteria 
    1) What CRUD operation will be performed on the data?
-   2) Is it required to apply a secure method?
-   3) Is it required to apply an idempotent method?
+   2) Is it necessary to use a secure method?
+   3) Is it necessary to use an idempotent method?
 3. Each request must contain:
    1) the method;
    2) the assumed URL path;
